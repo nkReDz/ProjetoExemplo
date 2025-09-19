@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net6.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.AspNetCore.Http" Version="2.3.0" />
+    <PackageReference Include="Microsoft.AspNetCore.Http.Abstractions" Version="2.3.0" />
+    <PackageReference Include="Microsoft.Extensions.DependencyInjection.Abstractions" Version="8.0.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\ProjetoExemplo.Application\ProjetoExemplo.Application.csproj" />
+    <ProjectReference Include="..\ProjetoExemplo.Bus\ProjetoExemplo.Bus.csproj" />
+    <ProjectReference Include="..\ProjetoExemplo.Data\ProjetoExemplo.Data.csproj" />
+    <ProjectReference Include="..\ProjetoExemplo.Domain.Core\ProjetoExemplo.Domain.Core.csproj" />
+  </ItemGroup>
+
+</Project>
